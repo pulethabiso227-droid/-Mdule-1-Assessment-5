@@ -52,10 +52,6 @@ body{
 
 #main-home{
     margin-top: 120px;
-    min-height: calc(100vh - 160px); /* adjust for header/footer height */
-    background: url('images/map.png');
-    background-size: cover;
-    background-position: center;
 }
 
 /*================ BOTTOM-TABS ================*/
